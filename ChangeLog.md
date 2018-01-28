@@ -1,14 +1,4 @@
-# ChangeLog  
 > 有时候代码内部排版问题、不怎么影响使用的修改就不列出来了  
-
-
-
-
-
-
-
-
-
 
 
 
@@ -232,24 +222,7 @@ libtorrent1/2改成de/qb（checkinstall后包名也会变）
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ### 2017.10.XX
 
 `inexistence 0.0.1`  
 1. 第一个版本，只能安装 qBittorrent 一个软件
-
-
