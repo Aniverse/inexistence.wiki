@@ -1,4 +1,3 @@
-# ChangeLog  
 > 有时候代码内部排版问题、不怎么影响使用的修改就不列出来了  
 
 
@@ -6,11 +5,158 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+### 2018.02.08
+
+`rtinst Aniverse Mod`  
+1. 修复 Ubuntu 16.04 下 Autodl-Irssi 安装不正确的问题  
+
+`ChangeLOG 0.2.0`  
+1. 2017.12.07-2018.02.08  
+2. 201710XX-20171015  
+
+
+
+
+
+### 2018.02.05
+
+`inexistence 0.9.5`  
+1. 又是 libtorrent-rasterbar 的问题
+没有完全修复，不知道怎么修，只能先提示用户没事不要去编译 libtorrent-rasterbar 1.0.11 给 Deluge 用  
+不过 Debian 9 下就是个问题了，因为自带的 lt 有 bug，估摸着要取消 C++11 了……
+
+
+
+
+
+### 2018.02.02
+
+`inexistence 0.9.5`  
+1. 对一些选项进行重新编号  
+2. 增加能够跳过校验的 Deluge 1.3.15 的隐藏选项  
+**一切后果自负**  
+3. 增加 Deluge 1.3.5-1.3.9 的隐藏选项，修复了这些旧版 Deluge SSL 连接的问题  
+SSL 的修改代码和 Deluge 1.3.11 的一样  
+4. Transmission 的无限打开文件数版本改到了 31 选项，目前还在测试阶段  
+5. 修复了 Deluge libtorrent 判断的问题  
+6. 密码长度要求降低到至少 8位  
+7. 已知问题：Transmission 无限打开数版本编译失败，以后看情况处理  
+
+`IPv6`  
+1. 加上了删除之前的 net.ipv6.conf.$INTERFACE.autoconf 的命令  
+
+`README 0.6.0`  
+1. **更新了 inexistence 安装脚本的截图**  
+2. 补充、修正了一些内容  
+
+`ChangeLOG 0.1.2`  
+1. 暂时先空着  
+
+
+
+
+
+### 2018.02.01
+
+`inexistence 0.9.5`  
+1. **Bump to 0.9.5**  
+2. 优化界面  
+3. 修复系统检查无效的问题  
+4. **通过修改脚本开头的 SYSTEMCHECK=1，允许跳过系统检查**  
+只不过 bug 我就不管了  
+5. 修复录入用户名输入 No 后无限循环的问题  
+6. **支持在 Debian 9 下编译 Transmission**  
+7. **支持在 Ubuntu 16.04 下编译 qBittorrent 4.0**  
+8. 使用 checkinstall 代替 make install，并写入对应的版本号  
+9. **尝试使 Transmission 突破 1024 打开数的限制**  
+因为可能存在问题，所以改成了需要手动输入版本的时候才会生效  
+10. 隐藏安装 libtorrent-rasterbar 0.16 分支的选项  
+11. 优化了检查 qb 版本是否大于等于 4.0 的判断方法  
+12. **qBittorrent 安装部分重新编号，增加了可以跳过校验的 3.3.11 版本**  
+**一切后果自负**  
+13. IPv6 地址的检测时间增加到 8 秒  
+
+`IPv6`  
+1. **使用 systemctl reload-or-restart networking.service 代替 ifdown && ifup**  
+应该没问题了吧，心情复杂  
+2. 加上了脚本的修改日期  
+
+`xiansu`  
+1. 对应 IPv6 脚本，更新了网卡的检测方式  
+
+`README 0.5.8`  
+1. 随着脚本的更新，修正了一些内容  
+
+`ChangeLOG 0.1.2`  
+1. 超前写日志失败，昨天有事出去了结果没更新，尴尬……  
+2. 2017.12-2018.02.01
+
+
+
+
+
+### 2018.01.31
+
+`README 0.5.5`  
+1. **更新了 inexistence 安装脚本的截图**  
+
+
+
+
+
+### 2018.01.30
+
+`inexistence 0.9.4`  
+1. 又缩短了一些语句，争取减少错位  
+哎，真是心情复杂。我猜不用 read -p 的话大概是不会错位的？  
+2. **export DEBIAN_FRONTEND=noninteractive**  
+也不知道有没有用，反正学到了就用上吧，QuickBox 是用了  
+3. 增加对 checkinstall 的安装，以及 checkinstall 设置的修改  
+4. 去除之前编译 FD_SETSIZE 的修改（Tr 老版本没有这个=1024的设定）  
+考虑明天直接上修改完后的包，不过这样有个问题，不好自定义版本，或者说要自定义版本得增加判断逻辑了，有点麻烦  
+5. **估摸着现在能在 Debian 9 编译 Transmission 了**  
+6. Transmission 的编译安装换用了 checkinstall  
+
+`IPv6`  
+1. 修复 Debian 9 下，默认网卡名多了一个冒号的问题  
+2. **修复没有成功删除之前配置文件，导致多次运行脚本可能失败的问题**  
+3. 考虑不用 ifup ifdown 了，失败率太高 ……  
+
+
+
+
+
 ### 2018.01.29
 
+`inexistence 0.9.4`  
+1. 编译安装 Transmission 时，设定 FD_SETSIZE=666666  
+2. **增加 Transmission 2.93 的安装选项**  
+3. **修复 qBittorrent 安装 libtorrent-rasterbar 判断逻辑错误的问题**  
+这导致了 Ubuntu 16.04 下没装 lt-r-dev，Debian 9 下编译了两次 lt 1.0.11  
+4. 修复 Deluge 编译 lt 时没写入版本号的问题  
+5. qBittorrent 编译 lt 时采用 checkinstall，写入版本号为实际并不存在的 1.0.12  
+6. 进一步缩短某些输出语句，尽量避免排版错位的问题  
+7. 加入了新的 alias，查看脚本错误更方便  
+
+`rtinst Aniverse Mod`  
+1. 移除升级已安装软件包的步骤，加快安装速度  
+
 `ChangeLOG 0.1.0`  
-1. 20171215-20180127  
-2. 201710XX-20171015
+1. 20171215-20180129  
+2. 201710XX-20171015  
 
 
 
@@ -22,6 +168,8 @@
 1. 20180104-20180127  
 2. 201710XX-20171015  
 3. 创建 WiKi，目前只存放日志  
+
+
 
 
 
@@ -175,6 +323,9 @@ wget 加入了是否安装的检测，没安装的话再执行安装
 `inexistence 0.9.1`  
 1. 修复系统为 Debian 8，不安装 Deluge 时 qBittorrent 由于 libtorrent-rasterbar-dev 版本过低无法编译的情况  
 
+`rtinst Aniverse Mod`  
+1. 去除 log 功能，以免出 bug （暂时懒得修复）  
+
 `ChangeLOG 0.0.1`  
 1. 第一次写 changelog，20180104-20180115  
 
@@ -247,6 +398,9 @@ wget 加入了是否安装的检测，没安装的话再执行安装
 5. **针对 Ubuntu PPA 安装 deluge，增加了 apt-mark hold 和指定安装 deluge ppa lt 的操作**  
 6. ipv6.sh 重命名为 ipv6  
 
+`rtinst Aniverse Mod`  
+1. 修复第二次运行 rtinst 由于 unzip 没有用 -O 参数导致安装卡住不动的问题  
+
 `readme 0.4.9`  
 1. 更新 ipv6  
 
@@ -257,6 +411,22 @@ wget 加入了是否安装的检测，没安装的话再执行安装
 `inexistence 0.8.9`  
 1. cesu 重命名为 spdtest  
 2. 缩短公网 IP 检测时间的长度  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -357,9 +527,12 @@ wget 加入了是否安装的检测，没安装的话再执行安装
 ### 2017.12.21
 
 `inexistence 0.8.8`  
-1. 已安装 rt 的话，提示改成请使用 rtupdate 更换版本
+1. 已安装 rt 的话，提示改成请使用 rtupdate 更换版本  
 2. 增加了到用户文件夹的软链  
-3. 增加了 screen 和 vnstat 的安装
+3. 增加了 screen 和 vnstat 的安装  
+
+`rtinst Aniverse Mod`  
+1. 修复SCGI Server Timeout 设置用户名的问题  
 
 `bdupload`  
 1. 修复时间判断不正确的问题  
@@ -456,13 +629,91 @@ wget 加入了是否安装的检测，没安装的话再执行安装
 ### 2017.12.13
 
 `inexistence 0.8.7`  
-1. 
+1. **Bump to 0.8.7**  
+2. Bug Fix：tr 装完后可能无法启动的问题  
+3. 增加高版本内核需要的 frimware  
+4. **增加安装 vncserer 的功能，但不启用**  
+5. 增加对于客户端安装情况的检查  
+6. UI Change：询问版本时的编号采用绿色字体  
+7. 安装 qb 4.0 版本时候的处理的变化  
+16.04 强制从 PPA 安装，Debian 8 强制换成 3.3.16  
+8. 优化对已安装的 BBR 的判断逻辑，加入了对魔改版 BBR 的识别  
+9. Bug Fix：写入 /etc/profile 的版本信息带上引号  
+10. 统一采用 libtorrent 1.0 分支用于 qb，不用 1.1  
+11. qb 编译时候 prefix=/usr  
+
+`readme 0.3.3-0.3.5`  
+1. bdupload 部分完善  
+2. 其他还有很多……  
 
 
 
 
 
+### 2017.12.12
 
+`inexistence 0.8.6`  
+1. Bug Fix：tr systemd  
+
+`readme 0.3.1-0.3.2`  
+
+
+
+
+
+### 2017.12.11
+
+`inexistence 0.8.6`  
+1. Bug Fix：修复 IPv4 地址不显示的问题  
+2. Bug Fix：修复 Debian 9 下安装 Tr 失败的问题  
+
+`readme 0.2.9-0.3.0`  
+1. **加入了 --no-check-certificate 参数**  
+2. **加入了 To Do List、Under Consideration、Known Issues**  
+
+
+
+
+### 2017.12.10
+
+`inexistence 0.8.6`  
+1. **Bump to 0.8.6**  
+2. New Function：先检测内网 IPv4 地址，再检测外网地址  
+3. rtorrent：安装 rar 5.5.0  
+4. rtorrent：生成 https 证书  
+5. **RENAME：去掉了.sh**  
+6. **New Function：read -e，允许删掉重写**  
+7. 往 /etc/profile 写入更多的安装选项  
+
+`mingling`  
+1. New Function：先检测内网 IPv4 地址，再检测外网地址  
+2. UI Change  
+3. 在网址界面去掉了账号密码的显示  
+
+`rtinst Aniverse Mod`  
+1. 修复 rar/unrar 安装的问题  
+
+`readme 0.2.2-0.2.8`  
+
+
+
+
+
+### 2017.12.09
+
+`inexistence 0.8.5`  
+1. UI Change  
+2. 修改一些文件的存放路径  
+3. tr 的配置文件存放位置改成 /root/.config/transmission-daemon  
+4. Bug Fix：换源时添加 key  
+
+`mingling`  
+1. 判断逻辑问题修复  
+
+`readme 0.1.0-0.2.1`  
+1. 初始化，完善  
+2. 写上 bdupload  
+3. 写上 Mingling  
 
 
 
@@ -470,15 +721,49 @@ wget 加入了是否安装的检测，没安装的话再执行安装
 
 ### 2017.12.08
 
-`inexistence `  
-1. 大量新脚本上传、内容更改  
-2. 一些小问题修复  
+`inexistence 0.8.5`  
+1. **Bump to 0.8.5**  
+2. **第一次写入脚本版本号和日期**  
+3. UI Change  
+4. 密码长度要求改为至少 9 位
+5. **五个新脚本，去掉了 bdshuchu**  
+bdinfo、bejietu、guazai、jietu、zuozhong  
+6. BDUpload Logo  
+7. 一些小问题修复  
+
+`xiansu`  
+1. 加入了在命令里填写网卡和网速的功能，适用于开机自启  
+
+`readme 0.0.9`  
+1. 修复安装命令错误运用管道的问题  
+
+
+
+
+
+### 2017.12.07
+
+`inexistence 0.8.4`  
+1. 初始化上传 bdupload、mingling、inexistence  
+
+`readme 0.0.8`  
+1. 安装命令的 source 改成 bash  
 
 
 
 
 
 
+
+
+
+
+
+
+似乎导致为止 GitHub 更新的部分写完了，剩下的是本地的部分了……真麻烦，呸  
+还有 rtinst 的部分……  
+
+-------------------
 
 
 
