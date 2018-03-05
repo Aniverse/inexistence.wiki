@@ -1,17 +1,244 @@
+# ChangeLog  
 > 有时候代码内部排版问题、不怎么影响使用的修改就不列出来了  
 
 
+### 2018.03.05
+
+`inexistence 0.9.7`  
+1. **Bug Fix：更换 ffmpeg 的下载链接为 GitHub 的链接，增加 -O 参数，版本改为 3.4.2**  
+2. UI：确认信息处增加 mono 和 wine 的选项  
+3. qBittorrent 3.3.11 的修改版增加一个 IO 显示 的 cherry-pick  
+
+`README 0.6.9`  
+1. 小修小补  
+
+`WiKi`  
+1. 碎碎念 Ver 0.2  
+2. add Chinese title  
 
 
 
 
 
+### 2018.03.04
+
+`inexistence 0.9.7`  
+1. **Bump to 0.9.7**  
+2. **New Feature：安装 VNC**  
+搞了好几个小时了还是没搞定，某些情况下没问题某些情况下死活连不上，(╯‵□′)╯︵┻━┻  
+3. **New Feature：安装 X2Go**  
+还是 X2Go 简单，就决定是你了！
+4. **New Feature：安装 wine**  
+5. **New Feature：安装 mono**  
+6. **New Feature：Uploading ToolBox**  
+安装最新版 ffmpeg、mkvtoolnix、mediainfo、eac3to，以及 mktorrent  
+配合远程桌面就可以在盒子上做 Remux 了  
+7. **New Feature：DeBUG**  
+8. UI：系统不支持时提示字体改成粗体，DISABLE 界面去掉感叹号，deluge libtorrent 去掉一些提示  
+9. TuCAO：我下次想又想往前进一个版本号了……  
+
+`README 0.6.8`  
+1. **补充了三个新选项的介绍**  
+
+`WiKi`  
+1. 碎碎念 Ver 0.1  
 
 
 
 
 
+### 2018.03.03
 
+`inexistence 0.9.6`  
+1. qBittorrent 的 libtorrent-rasterbar 若要编译，所用分支从 RC_1_0 改成了 libtorrent-1_0_11  
+2. 使用 rtinst 的 rt 脚本来管理 rt 和 irssi 的 alias 命令  
+3. 加入了搜索的 alias  
+4. 提示报错信息时加入了 jiaobenxuanxiang  
+5. **加入了 DISABLE=0，若启用的话则脚本无法正常运行**  
+目前不启用  
+
+`README 0.6.5`  
+1. 去除了 Usage  
+2. 去除了 bdjietu  
+3. 完善了其他的一些内容  
+
+
+
+
+
+### 2018.03.01
+
+`inexistence 0.9.6`  
+1. New Feature：如果 rtorrent 已经安装则使用 rtupdate 更换版本  
+2. 如果已经安装了 Transmission 或 qBittorrent，则本次安装采用 make install  
+3. 修复 cesu2 和 jiaobenet 的 alias  
+4. 网址检查设定了 6 秒的时限  
+5. 内部排版修改  
+
+`rtinst`  
+1. 从 GitHub 下载 xmlrpc  
+rtinst 作者指定的那个源这几天老是大姨妈，索性换了  
+
+
+
+
+
+### 2018.02.23
+
+`inexistence 0.9.6`  
+1. Bug Fix：修复 Deluge 选项不管怎么选都采用默认选项的问题  
+看来有的东西不能乱改  
+2. UI：提示 Flexget WebUI 的用户名是 flexget  
+
+
+
+
+
+### 2018.02.22
+
+`inexistence 0.9.6`  
+1. Bug Fix：修复安装包失败后没有退出的问题  
+修了三次，换了个姿势终于修好了 orz  
+2. UI：改进退出脚本以及提示跳过系统检查时的提示文字  
+
+`bluray 2.2.2`  
+1. **RENAME to bluray**  
+1. **Bump to 2.2.2**  
+这种东西的版本号其实就是随便写的  
+2. New Feature：在制作种子时可以选择暂时移除非必要的文件  
+因为 mktorrent 不支持跳过某些文件，所以只能先把文件移动到别的地方去了  
+一般这些文件都是 ANY!、FAB!、!UHD、MAKEMKV、disk.inf 之类的  
+3. New Feature：制作种子时候可以指定 Tracker  
+默认为空 Tracker，等站点自己修改  
+因为 HD-Torrents 必须写自己的 Tracker，所以单独为 HD-T 设计了一个选项  
+还有 Public Trackers 的选项，预设里写了 16 个公开的 Trackers  
+最后一个就是自定义 Tracker 的选项，不过自定义的话只能写一个 Tracker  
+
+
+
+
+
+### 2018.02.21
+
+`inexistence 0.9.6`  
+1. **增加 Transmission 2.92/2.93 跳过校验、破解文件打开数限制的版本**  
+隐藏选项11和12分别对应修改版的2.92/2.93  
+注意：跳过校验有风险，使用修改版客户端有风险，用不用自己看着办  
+2. 增加安装 ca-certificates  
+3. 不知道有没有修复包安装失败时没有 exit 的问题  
+
+`README 0.6.3`  
+1. 更新了几个隐藏选项的说明  
+2. 修改了使用说明  
+
+
+
+
+### 2018.02.19
+
+`jietu 2.1.0`  
+1. 检测 ffmpeg 和 mediainfo 命令是否可用  
+2. 检测是否有 root 权限，没有的话则要求必须自定义输出路径
+3. New Feature：允许自定义输出路径
+
+`guazai 2.0`  
+1. New Feature：三种模式：当前路径寻找 ISO 挂载，指定路径寻找 ISO 挂载，挂载指定 ISO  
+2. UI：界面改进，提示挂载模式
+3. ToDo：目前失败了也不会有提示，并且没有检测是否为 ISO 文件
+4. TuCao：然而 ToDo 的功能我大概是懒得做了……
+
+`jiegua 1.0`  
+1. NEW：统计当前已挂载 ISO 数量，批量解除挂载  
+
+`rtinst`  
+1. 去掉了某些冗长且无用的输出信息  
+2. 同步原作者代码，去掉了对 python-software-properties 的安装  
+
+`README 0.6.3`  
+1. **更新了 jietu、guazai、jiegua 安装脚本的说明和截图**  
+2. **修改了使用说明**  
+
+
+
+
+
+### 2018.02.16
+
+`inexistence 0.9.6`  
+1. **Bump to 0.9.6**  
+2. 其实这次单独而言没多少更新（不过相较 0.9.5 第一版还是有不少更新的），但就是想更新下版本号，新年了 ……  
+3. 增加安装 qBittorrent 4.0.4 的选项  
+4. BugFix：修复选择安装 qBittorrent 4.0.X 时候 Debian 9 和 Ubuntu 16.04 没提示文字的情况  
+5. 吐槽下，最近主要在弄 bdupload  
+
+`bdupload`  
+1. **Bump to 2.0.8**  
+2. 合并 bdupload-FH 分支  
+3. New Feature：可以在非共享盒子上运行  
+4. New Feature：NoInstall=1，允许每次都自动使用内置软件库  
+5. New Feature：RCLONE=1，允许使用 rclone 备份生成的文件  
+6. New Feature：DeBUG=1，允许输出更多的信息用于调试  
+7. New Feature：CustomedOutput=1，允许自定义输出路径  
+8. New Feature：判断是不是 UHD Blu-ray，是的话提示不支持，要求重新输入  
+9. New Feature：判断文件夹下是否有 BDMV 文件夹存在  
+10. New Feature：检测 DAR，默认使用 DAR 的分辨率，如不满意该分辨率也可以自定义分辨率  
+11. UI：每一步操作完成后输出 DONE，每一张截图完成后输出 DONE  
+12. 是否创建缩略图改成单独的问题  
+13. 截图时间间隔修改  
+14. 精简部分代码  
+15. 运行完毕后输出 BDinfo QuickSummary （如果扫描了的话）
+
+`jietu`  
+1. Bump to 2.0.0  
+2. New Feature：支持输入文件夹，会自动寻找文件夹里最大的文件来用于截图  
+3. New Feature：可以不指定分辨率，脚本会自动计算 DAR 后的分辨率用于截图  
+4. New Feature：判断视频时长，从而改变截图时间点  
+5. UI：界面改进，在截图前先打省略号，完成后输出 done  
+6. 主要代码都是 bdupload 小改一下  
+7. 下次可能加入指定输出路径的功能，需要自己修改脚本  
+
+
+
+
+
+### 2018.02.14
+
+`inexistence 0.9.5`  
+1. BugFix：修复系统不是 Debian 8 也会提示 qb 4.0 无法编译的问题  
+2. BugFix：修复 libtorrent 选项默认选项显示不正确的问题  
+3. BugFix：修复某些情况下可能 qb patch 没打上的问题  
+4. **BugFix：修复 Deluge libtorrent 安装判断逻辑的问题**  
+5. BugFix：修复安装失败时 tr 失败输出成 rt 日志的问题  
+6. 舍弃了 Deluge 编译时候 install 的非错误日志  
+
+
+
+
+
+### 2018.02.13
+
+`inexistence 0.9.5`  
+1. 排版上部分采用了 ; }  
+2. 修复 available 单词拼错的问题（没人报错？！）  
+3. **重新设计了 Deluge libtorrent 的选项**  
+- 考虑到有的时候可能会用脚本更换 Deluge 的版本，因此加入了不再安装 libtorrent 的选项（需要检测到已安装 deluge 才会显示这个选项）  
+- 此外，Ubuntu 系统也可以用来自 Deluge PPA 的 python-libtorrent，再另外编译自己需要的 Deluge 版本，因此加入了从 PPA 安装的选项  
+- 选择从系统源和 PPA 安装的话也会输出要安装的版本号提示  
+- 加入了可以自定义版本的功能，输入版本前会显示所有在 GitHub 上能下载的分支，不过能不能装上以及有没有 bug 是另一回事了  
+- 原先的 RC_1_0 之类的分支改成了 0.16.19 1.0.11 1.1.6 这样的版本，同时让 DELTPKG 自动检测版本号  
+- 修改了下默认选项的写法，感觉比之前好看一点  
+5. 修复替换系统源，wget 文件时没有用 --no-check-certificate 导致可能出错的问题  
+6. 修复安装包失败时，脚本没有退出，继续往下运行的问题  
+7. 部分输出内容很冗长的，丢弃掉错误输出以外的部分  
+8. qBittorrent 编译 libtorrent 时，只在 Ubuntu 16.04 下采用 C++11 模式  
+9. checkinstall 前先做 dpke -r，减少可能存在的重装时翻车的可能性（但还未经测试……）  
+10. checkinstall 后生成的安装包都会被存放到 /etc/inexistence/01.Log/INSTALLATION/packages 目录备用  
+11. Transmission 编译 libevent 从 checkinstall 改回了 make install  
+12. 部分 alias 调整，新增部分命令，举例如下：  
+- sshr 重启 SSH，并开启 root 登陆  
+- cronr 重启 cron  
+- deyongle 检查 deluge 默认下载路径占用的硬盘空间  
+13. 安装如有失败，在最后提示如何检查安装日志  
 
 
 
@@ -22,6 +249,7 @@
 
 `rtinst Aniverse Mod`  
 1. 修复 Ubuntu 16.04 下 Autodl-Irssi 安装不正确的问题  
+因为没安装 php-xml  
 
 `ChangeLOG 0.2.0`  
 1. 2017.12.07-2018.02.08  
@@ -473,7 +701,7 @@ wget 加入了是否安装的检测，没安装的话再执行安装
 
 `inexistence 0.8.9`  
 1. **Bump to 0.8.9**  
-2. alias xuanxiang，同时去掉了双引号（会显示在 cat里）  
+2. alias xuanxiang，同时去掉了双引号（会显示在 cat 里）  
 3. 输出文字大小写优化  
 4. 隐藏了 qb 3.12/13/15 的选项，Ubuntu 下 4.0.2 改成 4.0.3  
 5. **installed.lock 代替 /ect/profile 的安装信息注释**  
@@ -609,7 +837,7 @@ wget 加入了是否安装的检测，没安装的话再执行安装
 ### 2017.12.15
 
 `inexistence 0.8.7`  
-1. **去掉 webmin 的安装**  
+1. **去掉安装 webmin 的安装**  
 2. **增加了修改时区的功能**  
 3. 完善 alias  
 4. **将最大的分区的保留空间设置为 0**  
@@ -630,7 +858,7 @@ wget 加入了是否安装的检测，没安装的话再执行安装
 
 `inexistence 0.8.7`  
 1. **Bump to 0.8.7**  
-2. Bug Fix：tr 装完后可能无法启动的问题  
+2. Bug Fix：修复 tr 装完后可能无法启动的问题  
 3. 增加高版本内核需要的 frimware  
 4. **增加安装 vncserer 的功能，但不启用**  
 5. 增加对于客户端安装情况的检查  
@@ -760,7 +988,7 @@ bdinfo、bejietu、guazai、jietu、zuozhong
 
 
 
-似乎导致为止 GitHub 更新的部分写完了，剩下的是本地的部分了……真麻烦，呸  
+似乎到此为止 GitHub 更新的部分写完了，剩下的是本地的部分了……真麻烦，呸  
 还有 rtinst 的部分……  
 
 -------------------
