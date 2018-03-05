@@ -17,5 +17,10 @@ inexistence 里仍然带上了 bluray 脚本，只是不包含软件库
 #### BitTorrentClientCollection  
 https://github.com/Aniverse/BitTorrentClientCollection  
 因为有些软件下载链接看上去不是那么的“好看”，所以我索性自己把它们上传到 GitHub，要用的时候下载起来更方便  
-某些软件的修改版本也放在这里，比如解除打开数限制、可以跳过校验的 Transmission
-其实就是当做网盘用了  
+某些软件的修改版本也放在这里，比如解除打开数限制、可以跳过校验的 Transmission  
+其实我就是把 GitHub 当做可以获取直链的网盘用了，反正文件也不大  
+
+#### iFeral  
+https://github.com/Aniverse/iFeral  
+实在是懒得再写一个 FH 用的脚本了，就在 READM 给出了各种安装方式  
+姑且算是 inexistence (without root) 版？  
