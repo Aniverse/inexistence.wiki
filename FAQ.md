@@ -1,11 +1,11 @@
 # FAQ
 
-#### 我用你脚本碰到了 XXXX 的问题咋办  
+#### 我用你脚本碰到了 XXXX 的问题咋办？  
 请带上出错时候的详细信息（最好是日志）去开 issue，或者 QQ、TG 私聊我（不要群里 @ 我，不容易看到）  
-至于我 QQ、TG 号是什么你自己看着办了  
+至于我 QQ、TG 号是什么你自己看着办了，尽量 QQ 或者 issue，TG 我不是经常上  
 另外我不保证能解决你的问题  
 
-#### 你的脚本怎么这么垃圾
+#### 你的脚本怎么这么垃圾？
 [QuickBox](https://quickbox.io/)、[swizzin](https://swizzin.ltd) 了解一下  
 
 #### 如何卸载某个软件？
@@ -14,6 +14,7 @@
 
 其实根据你在运行脚本时候所选择的安装方式，卸载方法实际上也存在差异  
 我这里给出的命令都是根据源码安装对应的卸载命令，不过也不是卸载得很干净  
+如果你不是从源码安装的话，这里的卸载命令可能不适用  
 ```
 systemctl stop qbittorrent@用户名
 rm -rf /home/用户名/.config/qBittorrent
@@ -32,12 +33,6 @@ cd ; rm -rf /var/www/rutorrent /home/用户名/source /home/用户名/.rtorrent.
 systemctl stop deluged ; systemctl stop deluge-web
 rm -rf /root/.config/deluge
 cat /log/inexistence/deluge_filelist.txt | xargs rm -rf
-
-pip uninstall flexget -y
-
-rm -f $(which rclone)
-
-apt-get purge -y mono-complete winehq-stable
 ```
 
 #### 软件的配置文件在哪里？
@@ -67,7 +62,8 @@ rTorrent：`/home/用户名/.rtorrent.rc`
 ## 脚本无关的一些 FAQ
 
 #### Deluge 和 qBittorrent 哪个更好用，更能刷？
-看你自己洗好，别问我  
+看你自己喜好，别问我  
+反正我主要用 Deluge  
 
 #### 为什么别人的同型号盒子用同样的客户端刷起来比我好得多？
 别问我，问百度和谷歌  
