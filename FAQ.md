@@ -1,5 +1,3 @@
-# FAQ
-
 #### 我用你脚本碰到了 XXXX 的问题咋办？  
 请带上出错时候的详细信息（最好是日志）去开 issue，或者 QQ、TG 私聊我（不要群里 @ 我，不容易看到）  
 至于我 QQ、TG 号是什么你自己看着办了，尽量 QQ 或者 issue，TG 我不是经常上  
@@ -45,10 +43,10 @@ rTorrent：`/home/用户名/.rtorrent.rc`
 
 #### libtorrent-rasterbar 版本怎么选？
 我个人建议用 1.1.13，1.2 目前 Deluge 和 qBittorrent 的稳定版都还没有适配  
-同时 qBittorrent 4.1.4 及之后的版本不兼容 libtorrent 1.1.2 及以前的版本，如果需要使用最新版 qBittorrent，请使用 libtorrent 1.1.13   
+同时 qBittorrent 4.1.4 及之后的版本不兼容 libtorrent 1.1.2 及以前的版本，如果需要使用最新版 qBittorrent，请使用 libtorrent 1.1.13  
 
 #### qBittorrent 哪个版本更能刷？
-玄学问题，我不管，你爱用 3.3.11 那就 3.3.11，爱用 4.1.6 就 4.1。6，我什么都不知道  
+玄学问题，我不管，你爱用 3.3.11 那就 3.3.11，爱用 4.1.6 就 4.1.6，反正我用最新版  
 
 #### Deluge 成天失联怎么办？
 我也不知道，换 libtorrent 1.0 或许可以解决失联，但是相对的 libtorrent 1.0 的 IO 表现会差不少  
@@ -59,18 +57,16 @@ rTorrent：`/home/用户名/.rtorrent.rc`
 
 
 
-## 脚本无关的一些 FAQ
+# 脚本无关的一些 FAQ
 
 #### Deluge 和 qBittorrent 哪个更好用，更能刷？
-看你自己喜好，别问我  
-反正我主要用 Deluge  
+看你自己喜好，别问我。反正我主要用 Deluge  
 
 #### 为什么别人的同型号盒子用同样的客户端刷起来比我好得多？
 别问我，问百度和谷歌  
 
-#### bbr、魔改 bbr (tsunami)、魔改 bbr (nanqinglang)、bbrplus、ServerSpeeder、LotServer 哪个好用？
-自己试试看就知道了，别问我  
-反正我个人 bbr 和锐速都有在用，看情况决定用哪个  
+#### bbr、魔改 bbr、bbrplus、ServerSpeeder、LotServer 哪个好用？
+自己试试看就知道了，别问我。反正我个人 bbr 和锐速都有在用，看情况决定用哪个  
 
 #### 你推荐用什么盒子？
 说来话长，以后再写  
