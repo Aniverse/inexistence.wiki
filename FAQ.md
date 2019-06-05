@@ -4,7 +4,7 @@
 另外我不保证能解决你的问题  
 
 #### 你的脚本怎么这么垃圾？
-[QuickBox](https://quickbox.io/)、[swizzin](https://swizzin.ltd) 了解一下  
+[QuickBox](https://quickbox.io/)、[swizzin](https://swizzin.ltd)、[PGBlitz](https://pgblitz.com)、[Cloudbox](https://cloudbox.works/)、[AtoMiC-ToolKit](https://github.com/htpcBeginner/AtoMiC-ToolKit) 了解一下  
 
 #### 如何卸载某个软件？
 我基本上没考虑过如何卸载，作为一名成天重装系统全盘格式化的人来说我不是很在乎这个 ……  
@@ -19,7 +19,7 @@ rm -rf /home/用户名/.config/qBittorrent
 dpkg -r qbittorrent-nox
 
 systemctl stop transmission
-rm -rf /root/.config/qBittorrent
+rm -rf /root/.config/transmission-daemon
 dpkg -r transmission-daemon
 
 su 用户名 -c "rt stop"
@@ -69,4 +69,5 @@ rTorrent：`/home/用户名/.rtorrent.rc`
 自己试试看就知道了，别问我。反正我个人 bbr 和锐速都有在用，看情况决定用哪个  
 
 #### 你推荐用什么盒子？
-说来话长，以后再写  
+这个问题和你的预算、刷什么站、打算刷到什么程度很有关系。你先要明确这三个问题的答案。  
+这个说来话长，以后再写，无限期咕咕  
