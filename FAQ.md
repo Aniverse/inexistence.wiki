@@ -1,3 +1,10 @@
+#### 我用你脚本碰到了 XXXX 的问题咋办？  
+请带上出错时候的详细信息（最好是日志）去开 issue，或者 QQ 私聊我（不要群里 @ 我，不容易看到）  
+另外我不保证能解决你的问题  
+
+#### 还有什么别的盒子脚本吗？
+[QuickBox Lite](https://github.com/amefs/quickbox-lite)、[QuickBox ARM](https://github.com/amefs/quickbox-arm)、[QuickBox](https://quickbox.io/)、[swizzin](https://swizzin.ltd)、[PGBlitz](https://pgblitz.com)、[Cloudbox](https://cloudbox.works/)、[AtoMiC-ToolKit](https://github.com/htpcBeginner/AtoMiC-ToolKit) 了解一下  
+
 #### 软件的配置文件在哪里？
 
 qBittorrent：`/home/用户名/.config/qBittorrent/qBittorrent.conf`  
@@ -7,13 +14,6 @@ Transmission：`/root/.config/transmission-daemon/settings.json`
 rTorrent：`/home/用户名/.rtorrent.rc`  
 Flexget：`/root/.config/flexget/config.yml`  
 AutoDL-Irssi：`/home/用户名/.autodl/autodl.cfg`  
-
-#### 我用你脚本碰到了 XXXX 的问题咋办？  
-请带上出错时候的详细信息（最好是日志）去开 issue，或者 QQ 私聊我（不要群里 @ 我，不容易看到）  
-另外我不保证能解决你的问题  
-
-#### 还有什么别的盒子脚本吗？
-[QuickBox Lite](https://github.com/amefs/quickbox-lite)、[QuickBox ARM](https://github.com/amefs/quickbox-arm)、[QuickBox](https://quickbox.io/)、[swizzin](https://swizzin.ltd)、[PGBlitz](https://pgblitz.com)、[Cloudbox](https://cloudbox.works/)、[AtoMiC-ToolKit](https://github.com/htpcBeginner/AtoMiC-ToolKit) 了解一下  
 
 #### 如何卸载某个软件？
 之前我基本上没考虑过如何卸载，我不是很在乎这个功能 ……  
@@ -28,7 +28,10 @@ dpkg -r qbittorrent-nox
 
 systemctl stop transmission
 rm -rf /root/.config/transmission-daemon
+# 源码安装
 dpkg -r transmission-daemon
+# deb 或者 apt 安装
+apt-get -y purge transmission-daemon && apt-get autoremove -y
 
 su 用户名 -c "rt stop"
 cd /home/用户名/source/libtorrent* && make uninstall
@@ -74,8 +77,8 @@ cat /log/inexistence/deluge_filelist.txt | xargs rm -rf
 
 #### 你推荐用什么盒子？
 这个问题和你的预算、刷什么站、你打算怎么刷、打算刷到什么程度很有关系。你先要明确这四个问题的答案。  
-预算：比如说 30 每月和 200 每月，选择范围会差很多
-刷啥：刷 Redacted 和刷 CHDBits 完全是不一样的刷法
-怎刷：发种刷、手动加种刷、脚本抓取免费种刷、RSS 官组刷，多盒分开全站 RSS 刷，不同刷法一个月能刷的流量会差很多
-程度：你是打算 2 个月把馒头刷到 1PB，还是刷个几十 TB 就吸血了？差别也很大
-这个说来话长，以后再写，无限期咕咕  
+预算：比如说 30 每月和 200 每月，选择范围会差很多  
+刷啥：刷 Redacted 和刷 CHDBits 完全是不一样的刷法  
+怎刷：发种刷、手动加种刷、脚本抓取免费种刷、RSS 官组刷，多盒分开全站 RSS 刷，不同刷法一个月能刷的流量会差很多  
+程度：你是打算 2 个月把馒头刷到 1PB，还是刷个几十 TB 就吸血了？差别也很大  
+这个说来话长，你可以参考下[特价 seedbox 统计](https://kdocs.cn/l/sNHCWHL2J)来挑选高性价比的盒子（很多绝版了只能找人收）  
