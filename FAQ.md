@@ -1,13 +1,23 @@
+#### 软件的配置文件在哪里？
+
+qBittorrent：`/home/用户名/.config/qBittorrent/qBittorrent.conf`  
+qBittorrent 种子目录：`/home/用户名/.local/share/data/qBittorrent/BT_backup`  
+Deluge：`/root/.config/deluge`  
+Transmission：`/root/.config/transmission-daemon/settings.json`  
+rTorrent：`/home/用户名/.rtorrent.rc`  
+Flexget：`/root/.config/flexget/config.yml`  
+AutoDL-Irssi：`/home/用户名/.autodl/autodl.cfg`  
+
 #### 我用你脚本碰到了 XXXX 的问题咋办？  
-请带上出错时候的详细信息（最好是日志）去开 issue，或者 QQ、TG 私聊我（不要群里 @ 我，不容易看到）  
+请带上出错时候的详细信息（最好是日志）去开 issue，或者 QQ 私聊我（不要群里 @ 我，不容易看到）  
 另外我不保证能解决你的问题  
 
-#### 你的脚本怎么这么垃圾？
-[QuickBox](https://quickbox.io/)、[swizzin](https://swizzin.ltd)、[PGBlitz](https://pgblitz.com)、[Cloudbox](https://cloudbox.works/)、[AtoMiC-ToolKit](https://github.com/htpcBeginner/AtoMiC-ToolKit) 了解一下  
+#### 还有什么别的盒子脚本吗？
+[QuickBox Lite](https://github.com/amefs/quickbox-lite)、[QuickBox ARM](https://github.com/amefs/quickbox-arm)、[QuickBox](https://quickbox.io/)、[swizzin](https://swizzin.ltd)、[PGBlitz](https://pgblitz.com)、[Cloudbox](https://cloudbox.works/)、[AtoMiC-ToolKit](https://github.com/htpcBeginner/AtoMiC-ToolKit) 了解一下  
 
 #### 如何卸载某个软件？
-我基本上没考虑过如何卸载，我不是很在乎这个功能 ……  
-不过还是打算做下载功能的，只不过不知道什么时候才能弄完，优先级比较靠后  
+之前我基本上没考虑过如何卸载，我不是很在乎这个功能 ……  
+现在还在早期阶段的新脚本有设计写在功能，不过进度还比较慢  
 
 根据你在运行脚本时候所选择的安装方式，卸载方法实际上也存在差异  
 我下边给出的命令都是根据源码安装对应的卸载命令，如果你不是从源码安装的话，这里的卸载命令可能不适用  
@@ -31,27 +41,19 @@ rm -rf /root/.config/deluge
 cat /log/inexistence/deluge_filelist.txt | xargs rm -rf
 ```
 
-#### 软件的配置文件在哪里？
-
-Deluge：`/root/.config/deluge`  
-Transmission：`/root/.config/transmission-daemon/settings.json`  
-Flexget：`/root/.config/flexget/config.yml`  
-qBittorrent：`/home/用户名/.config/qBittorrent/qBittorrent.conf`  
-rTorrent：`/home/用户名/.rtorrent.rc`  
-
 #### libtorrent-rasterbar 版本怎么选？
-我个人建议用 1.1.13。1.2 的话目前 Deluge 1.3.15 和 qBittorrent 4.1.6 都还没有适配  
-而 Deluge 2.0.x 几乎还没有 PT 站支持，qBittorrent 4.2.0 还没发布（即便发布了安装也会比较麻烦）  
-同时 qBittorrent 4.1.4 及之后的版本不兼容 libtorrent 1.0.x，如果需要使用最新版 qBittorrent，建议使用 libtorrent 1.1.13  
-
-#### qBittorrent 哪个版本更能刷？
-玄学问题，你爱用 3.3.11 那就 3.3.11，爱用 4.1.6 就 4.1.6 吧，反正我用最新版  
+我个人建议用 1.1.14。1.2 的话目前存在一些问题，且 Deluge 1.3.15 和 qBittorrent 4.1.9 不兼容 1.2  
+而 Deluge 2.0.x 几乎还没有 PT 站支持，qBittorrent 4.2.1 的性能表现不如 4.1.9  
+同时 qBittorrent 4.1.4 及之后的版本不兼容 libtorrent 1.0.x，如果需要使用最新版 qBittorrent，建议使用 libtorrent 1.1.14  
 
 #### Deluge 成天失联怎么办？
-我也不知道，换 libtorrent 1.0 或许可以解决失联，但是相对的 libtorrent 1.0 的 IO 表现会差不少  
+这个应该是 libtorrent 的锅，暂无解决办法。
+有时候我通过限制网速来降低系统资源占用率，然后就能打开 WebUI 了（用 `xiansu` 命令）  
+此外换 libtorrent 1.0 或许可以解决失联，但是相对的 libtorrent 1.0 的 IO 表现会差不少  
 
 #### mingling 脚本有些地方有问题
 这个脚本年久失修了，我已经放弃治疗了  
+
 
 
 
@@ -62,7 +64,10 @@ rTorrent：`/home/用户名/.rtorrent.rc`
 看你自己喜好，别问我。反正我主要用 Deluge  
 
 #### 为什么别人的同型号盒子用同样的客户端刷起来比我好得多？
-别问我，问百度和谷歌  
+首先，同型号的盒子之间刷力确实会存在区别，比如硬盘好坏，网络好坏等等。不是说一个型号性能表现就会一样，即便是 CPU 也有体质问题，是吧？  
+再其次，可能别人比你更会使用盒子。使用盒子并不是无门槛的事情，有些大佬为了达到更强的刷力还会自己会改进 TCP 拥塞控制算法……  
+另外，不要指望有人分享给你他们的配置，绝大多数人是不会分享的。很简单的一个道理：现在某个大佬比大多数人牛逼，是因为他有独特的使用技巧，如果他把这等技巧公开分享了，那大家都变强了，但与此同时也就意味着，大家都回到了同一个水平上，很难分出高下。  
+现在你刷一个种子能到 30 分享率，那是因为有一些垃圾盒子和本地党在给你送流量，如果这些韭菜都变得和你一样强了，你分享率说不定连 1 都维持不了。  
 
 #### bbr、魔改 bbr、bbrplus、ServerSpeeder、LotServer 哪个好用？
 自己试试看就知道了，别问我。反正我个人 bbr 和锐速都有在用，看情况决定用哪个  
