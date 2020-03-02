@@ -2,7 +2,7 @@
 请带上出错时候的详细信息（最好是日志）去开 issue，或者 QQ 私聊我（不要群里 @ 我，不容易看到）  
 另外我不保证能解决你的问题  
 
-#### 还有什么别的盒子脚本吗？
+#### 还有什么别的盒子安装脚本吗？
 [QuickBox Lite](https://github.com/amefs/quickbox-lite)、[QuickBox ARM](https://github.com/amefs/quickbox-arm)、[QuickBox](https://quickbox.io/)、[swizzin](https://swizzin.ltd)、[PGBlitz](https://pgblitz.com)、[Cloudbox](https://cloudbox.works/)、[AtoMiC-ToolKit](https://github.com/htpcBeginner/AtoMiC-ToolKit) 了解一下  
 
 #### 软件的配置文件在哪里？
@@ -12,7 +12,7 @@ qBittorrent 种子目录：`/home/用户名/.local/share/data/qBittorrent/BT_bac
 Deluge：`/root/.config/deluge`  
 Transmission：`/root/.config/transmission-daemon/settings.json`  
 rTorrent：`/home/用户名/.rtorrent.rc`  
-Flexget：`/root/.config/flexget/config.yml`  
+Flexget：`/home/用户名/.config/flexget/config.yml`  
 AutoDL-Irssi：`/home/用户名/.autodl/autodl.cfg`  
 
 #### 如何卸载某个软件？
@@ -22,7 +22,7 @@ AutoDL-Irssi：`/home/用户名/.autodl/autodl.cfg`
 根据你在运行脚本时候所选择的安装方式，卸载方法实际上也存在差异  
 我下边给出的命令都是根据源码安装对应的卸载命令，如果你不是从源码安装的话，这里的卸载命令可能不适用  
 ```
-systemctl stop qbittorrent@用户名
+systemctl stop qbittorrent@用户名 ; systemctl disable qbittorrent@用户名
 rm -rf /home/用户名/.config/qBittorrent
 dpkg -r qbittorrent-nox
 
@@ -42,6 +42,10 @@ cd ; rm -rf /var/www/rutorrent /home/用户名/source /home/用户名/.rtorrent.
 systemctl stop deluged ; systemctl stop deluge-web
 rm -rf /root/.config/deluge
 cat /log/inexistence/deluge_filelist.txt | xargs rm -rf
+
+systemctl stop flexget@用户名 ; systemctl disable flexget@用户名
+rm -rf /home/用户名/.config/flexget
+pip3 uninstall flexget
 ```
 
 #### libtorrent-rasterbar 版本怎么选？
