@@ -5,19 +5,13 @@
 #### 还有什么别的盒子安装脚本吗？
 [QuickBox Lite](https://github.com/amefs/quickbox-lite)、[QuickBox ARM](https://github.com/amefs/quickbox-arm)、[QuickBox](https://quickbox.io/)、[swizzin](https://swizzin.ltd)、[PGBlitz](https://pgblitz.com)、[Cloudbox](https://cloudbox.works/)、[AtoMiC-ToolKit](https://github.com/htpcBeginner/AtoMiC-ToolKit) 了解一下  
 
-#### 软件的配置文件在哪里？
+#### 软件的配置文件和日志都放在哪里？
 
-qBittorrent：`/home/用户名/.config/qBittorrent/qBittorrent.conf`  
-qBittorrent 种子目录：`/home/用户名/.local/share/data/qBittorrent/BT_backup`  
-Deluge：`/root/.config/deluge`  
-Transmission：`/root/.config/transmission-daemon/settings.json`  
-rTorrent：`/home/用户名/.rtorrent.rc`  
-FlexGet：`/home/用户名/.config/flexget/config.yml`  
-AutoDL-Irssi：`/home/用户名/.autodl/autodl.cfg`  
+2020.07.16 以后，各软件的日志文件和配置文件可以在 `/home/用户名/inexistence` 下找到  
 
 #### 如何卸载某个软件？
 之前我基本上没考虑过如何卸载，我不是很在乎这个功能 ……  
-现在还在早期阶段的新脚本有设计写在功能，不过进度还比较慢  
+现在还在早期阶段的新脚本有设计卸载功能，不过这方面的进度还比较慢  
 
 根据你在运行脚本时候所选择的安装方式，卸载方法实际上也存在差异  
 我下边给出的命令都是根据源码安装对应的卸载命令  
@@ -49,16 +43,6 @@ rm -rf /home/用户名/.config/flexget
 pip3 uninstall flexget
 ```
 
-#### libtorrent-rasterbar 版本怎么选？
-我个人建议用 1.1.14。1.2 的话目前存在一些问题，且 Deluge 1.3.15 和 qBittorrent 4.1.9 不兼容 1.2  
-1.0 相比 1.1，IO 表现差很多，在我看来仅存的优点是配合 de 1.3.15 不容易失联  
-而 Deluge 2.0.3 还有很多国内 PT 站不支持，qBittorrent 4.2.1 的性能表现不如 4.1.9  
-同时 qBittorrent 4.1.4 及之后的版本不兼容 libtorrent 1.0.x，因此还是推荐 1.1.14
-
-#### Deluge 成天失联怎么办？
-这个应该是 libtorrent 的锅，暂无解决办法。
-有时候我通过限制网速来降低系统资源占用率，然后就能打开 WebUI 了（用 `xiansu` 命令）  
-此外换 libtorrent 1.0 或许可以解决失联，但是相对的 libtorrent 1.0 的 IO 表现会差不少  
 
 
 
@@ -69,9 +53,9 @@ pip3 uninstall flexget
 看你自己喜好，别问我。反正我主要用 Deluge  
 
 #### 为什么别人的同型号盒子用同样的客户端刷起来比我好得多？
-首先，同型号的盒子之间刷力确实会存在区别，比如硬盘好坏，网络好坏等等。不是说一个型号性能表现就会一样  
-再其次，可能别人比你更会使用盒子。使用盒子并不是无门槛的事情，有很多地方都有提升空间。    
-另外，不要指望有人分享给你他们的配置，绝大多数人是不会分享的。很简单的一个道理：现在某个大佬比大多数人牛逼，是因为他有独特的使用技巧，如果他把这等技巧公开分享了，那大家都变强了，但与此同时也就意味着，大家都回到了同一个水平上，很难分出高下。  
+首先，同型号的盒子之间刷力确实会存在区别，比如硬盘好坏，网络好坏等等。  
+再其次，可能别人比你更会使用盒子。使用盒子并不是无门槛的事情，有很多地方都有提升空间。  
+另外，不要指望有人分享给你他们的配置，绝大多数人是不会分享的。很简单的一个道理：现在某个大佬比大多数人牛逼，是因为他有独特的使用技巧，如果他把这等技巧公开分享了，那大家都变强了，但与此同时也就意味着，大家都到了同一个水平上，很难分出高下。  
 现在你刷一个种子能到 30 分享率，那是因为有一些垃圾盒子和本地党在给你送流量，如果这些韭菜都变得和你一样强了，你分享率说不定连 1 都维持不了。Red 为什么难刷？就是因为刷的大多都是强力盒子，没多少本地韭菜和垃圾盒子送温暖，竞争就激烈了  
 
 #### bbr、魔改 bbr、bbrplus、ServerSpeeder、LotServer 哪个好用？
